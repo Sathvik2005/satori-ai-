@@ -1,0 +1,6 @@
+{
+  "name": "Satori AI",
+  "description": "Satori AI: The premium SaaS Omni-Learning Platform. Dive deep into any concept, master knowledge with Spaced Repetition (SRS), interactive adaptive quizzes, voice-guided AI, and rich gamification.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
